@@ -1,0 +1,1 @@
+This lab was actually pretty straight forward until I had gotten to the IPV4 and PFSense portions, I think I could probably just chalk those up to being not as experienced with all of this. All in all though, I really enjoyed this lab! I loved jumping around different VMs and configuring the network in all of them. 
