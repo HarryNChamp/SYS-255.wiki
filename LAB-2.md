@@ -10,4 +10,4 @@ Testing out connectivity ^
 ![image](https://github.com/HarryNChamp/SYS-255/assets/112408779/2181ee5e-4e3f-4ada-bd94-f1e88baecb06)
 Pinging domain ^
 ![image](https://github.com/HarryNChamp/SYS-255/assets/112408779/63f26378-e457-4bd7-87e3-e402a76f4d2c)
-The picture above shows the final result
+The picture above shows the final result of the lab, the server is all set up and ready to go with it's first user added onto it.
