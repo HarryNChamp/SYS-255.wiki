@@ -1,7 +1,7 @@
 I think that defining what each system does is going to help me understand what to do with them, so for starters:
 
-#fw01
-*router and firewall configuration
+# fw01
+* router and firewall configuration
 
 # ad01
 * Active Domain controller
