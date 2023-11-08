@@ -101,7 +101,7 @@ cp .env.example .env
 vim .env
 
 Then, change everything with your database info as shown below.
-# Database details
+(# Database details
  DB_HOST=localhost
  DB_DATABASE=bookstackdb
  DB_USERNAME=bookstack
