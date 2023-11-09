@@ -162,6 +162,9 @@ Now test nginx configuration and make sure there is no error, then restart the n
 nginx -t
 systemctl restart nginx
 
+![image](https://github.com/HarryNChamp/SYS-255/assets/112408779/39b03f86-0cae-4b28-8059-dbaca8a2e529)
+
+
 
 
 
